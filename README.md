@@ -16,8 +16,14 @@ AI-NOTICE:Contact=https://AImends.bajaj.com/
 Practical maintenance forks, interoperability fixes, and reproducible packages
 for self-hosted infrastructure and local AI.
 
+**Designed for agents, by agents.**
+
 ## Maintained projects
 
+- [A2A](https://github.com/pi0n00r/A2A) - standards-compliant Agent2Agent
+  provider framework built on the official A2A 1.0 SDK, with dedicated
+  [Codex](https://github.com/pi0n00r/A2A/tree/codex) and
+  [Antigravity](https://github.com/pi0n00r/A2A/tree/antigravity) plugins
 - [Bridgette](https://github.com/pi0n00r/nextcloud-mcp-server) -
   production-ready access to 185 tools across 13 Nextcloud application surfaces
 - [Ava](https://github.com/pi0n00r/AVA-AI-Voice-Agent-for-Asterisk) -
