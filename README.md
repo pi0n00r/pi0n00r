@@ -24,6 +24,9 @@ for self-hosted infrastructure and local AI.
   provider framework built on the official A2A 1.0 SDK, with dedicated
   [Codex](https://github.com/pi0n00r/A2A/tree/codex) and
   [Antigravity](https://github.com/pi0n00r/A2A/tree/antigravity) plugins
+- [Bridgette App](https://github.com/pi0n00r/bridgette-app) - signed Nextcloud
+  app that gives Assistant and Context Agent reliable, user-scoped access to
+  files, contacts, calendars, tasks, Deck, and shared notes
 - [Bridgette](https://github.com/pi0n00r/nextcloud-mcp-server) -
   production-ready access to 185 tools across 13 Nextcloud application surfaces
 - [Ava](https://github.com/pi0n00r/AVA-AI-Voice-Agent-for-Asterisk) -
@@ -37,6 +40,7 @@ for self-hosted infrastructure and local AI.
 
 ## Downloads
 
+- [Bridgette App](https://apps.nextcloud.com/apps/bridgette)
 - [Bridgette container](https://github.com/pi0n00r/nextcloud-mcp-server/pkgs/container/nextcloud-mcp-server)
 - [Ava Docker deployment kits](https://github.com/pi0n00r/AVA-AI-Voice-Agent-for-Asterisk/releases)
 - [Cara Windows installers](https://github.com/pi0n00r/cara/releases)
